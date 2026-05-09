@@ -1,12 +1,7 @@
-// ============================================
-// API CONFIGURATION
-// ============================================
-// Backend endpoint for secure question generation
+// API CONFIGURATION and Backend endpoint for secure question generation
 const API_URL = "/api/generate";
 
-// ============================================
 // MAIN FUNCTION - Groq API Call
-// ============================================
 async function generateQuestions() {
   const jobTitleInput = document.getElementById("jobTitle");
   const jobTitle = jobTitleInput.value.trim();
