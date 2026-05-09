@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Question Generator - Powered by Groq</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Interview Question Generator <span class="badge">Powered by Groq</span></h1>
+        <div class="subtitle">
+            AI-powered questions tailored to any job role
+            <button class="example-badge" onclick="setExample()">Try: Customer Success Manager</button>
+        </div>
+
+        <div class="input-group">
+            <label for="jobTitle">Job Title</label>
+            <input 
+                type="text" 
+                id="jobTitle" 
+                placeholder="e.g., Frontend Developer, Product Manager, Data Scientist"
+                value="Customer Success Manager"
+            >
+        </div>
+
+        <button id="generateBtn" onclick="generateQuestions()">
+            Generate Interview Questions with Groq →
+        </button>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            Groq is thinking of great questions...
+        </div>
+
+        <div class="results" id="results"></div>
+        <div class="footer-note">⚡ Powered by groq — built for speed</div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

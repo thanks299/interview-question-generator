@@ -1,0 +1,4 @@
+.env
+.model=grok-4.1-fast-reasoning
+node_modules/
+dist/
